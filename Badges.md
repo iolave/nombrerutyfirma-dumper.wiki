@@ -1,1 +1,1 @@
-Testing badges.
+<!-- testing badges -->
