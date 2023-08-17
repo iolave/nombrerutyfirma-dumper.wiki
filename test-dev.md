@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"test","message":"passing","color":"success","logo":"GitHub"}
+{"schemaVersion":1,"label":"Tests","message":"passing","color":"success"}
