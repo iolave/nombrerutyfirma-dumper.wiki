@@ -1,1 +1,1 @@
-<!-- testing badges -->
+<html><!-- testing badges --></html>
