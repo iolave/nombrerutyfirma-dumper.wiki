@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Tests","message":"failing","color":"critical"}
+{"schemaVersion":1,"label":"Tests","message":"passing","color":"success"}
